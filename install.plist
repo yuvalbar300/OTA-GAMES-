@@ -13,6 +13,22 @@
                     <key>url</key>
                     <string>https://huggingface.co/datasets/yuval852/CounterFlame1.5/resolve/main/CounterFlame1.5_1.5_1797705912.ipa</string>
                 </dict>
+                <dict>
+                    <key>kind</key>
+                    <string>display-image</string>
+                    <key>needs-shine</key>
+                    <false/>
+                    <key>url</key>
+                    <string>https://huggingface.co/datasets/yuval852/CounterFlame1.5/resolve/main/photo_5852989570964722270_m.jpg</string>
+                </dict>
+                <dict>
+                    <key>kind</key>
+                    <string>full-size-image</string>
+                    <key>needs-shine</key>
+                    <false/>
+                    <key>url</key>
+                    <string>https://huggingface.co/datasets/yuval852/CounterFlame1.5/resolve/main/photo_5852989570964722270_m.jpg</string>
+                </dict>
             </array>
             <key>metadata</key>
             <dict>
