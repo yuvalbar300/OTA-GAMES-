@@ -1,13 +1,185 @@
 <!doctype html>
-<html>
+<html lang="he" dir="rtl">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="refresh" content="0;url=itms-services://?action=download-manifest&url=https%3A%2F%2Fyuvalbar300.github.io%2FOTA-GAMES-%2Finstall.plist" />
-  <script>
-    location.replace("itms-services://?action=download-manifest&url=https%3A%2F%2Fyuvalbar300.github.io%2FOTA-GAMES-%2Finstall.plist");
-  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>התקנת CounterFlame 1.5</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131822;
+      --card-border: rgba(255, 255, 255, 0.09);
+      --text: #f3f6fc;
+      --muted: #9aa6bd;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --surface: #0b0e14;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(circle at 50% -10%, rgba(59, 130, 246, 0.24), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 410px;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      color: #93c5fd;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .logo {
+      width: 116px;
+      height: 116px;
+      border-radius: 28px;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 16px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 6px 0 22px;
+      font-size: 13px;
+      color: var(--muted);
+      direction: ltr;
+    }
+
+    .install-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 16px;
+      background: linear-gradient(180deg, #4f8ff7, var(--accent));
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.35);
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .install-btn:hover { background: var(--accent-hover); }
+    .install-btn:active { transform: scale(0.985); }
+
+    .divider {
+      height: 1px;
+      background: var(--card-border);
+      margin: 22px 0 16px;
+    }
+
+    .hint {
+      margin: 0 0 10px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .link-box {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--card-border);
+      color: #cbd5e1;
+      font-size: 11px;
+      direction: ltr;
+      text-align: left;
+      word-break: break-all;
+      user-select: all;
+    }
+
+    .copy-btn {
+      margin-top: 10px;
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--card-border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover { background: rgba(255, 255, 255, 0.08); }
+  </style>
 </head>
 <body>
-  <a href="itms-services://?action=download-manifest&url=https%3A%2F%2Fyuvalbar300.github.io%2FOTA-GAMES-%2Finstall.plist">Open in Safari</a>
+  <main class="card">
+    <div class="badge">iOS & iPadOS • OTA</div>
+    <img
+      class="logo"
+      src="https://huggingface.co/datasets/yuval852/CounterFlame1.5/resolve/main/counterflameLogo.png"
+      alt="CounterFlame 1.5"
+      width="128"
+      height="128"
+    />
+    <h1>CounterFlame 1.5</h1>
+    <p class="meta">com.ScarletWork.CounterFlame • v1.5</p>
+
+    <a
+      class="install-btn"
+      href="itms-services://?action=download-manifest&url=https%3A%2F%2Fyuvalbar300.github.io%2FOTA-GAMES-%2Finstall.plist"
+    >
+      התקן באייפון / אייפד
+    </a>
+
+    <div class="divider"></div>
+
+    <p class="hint">
+      נפתחת מתוך דיסקורד והכפתור לא פותח את חלון ההתקנה? העתק את הקישור והדבק ב-<strong>Safari</strong>.
+    </p>
+    <div class="link-box" id="otaUrl">itms-services://?action=download-manifest&url=https%3A%2F%2Fyuvalbar300.github.io%2FOTA-GAMES-%2Finstall.plist</div>
+    <button class="copy-btn" type="button" onclick="copyLink()">העתק קישור ל-Safari</button>
+  </main>
+
+  <script>
+    function copyLink() {
+      const text = document.getElementById("otaUrl").textContent.trim();
+      const btn = document.querySelector(".copy-btn");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = "הועתק!";
+          setTimeout(() => (btn.textContent = "העתק קישור ל-Safari"), 1800);
+        });
+      }
+    }
+  </script>
 </body>
 </html>
