@@ -46,27 +46,14 @@
 <body>
   <main class="card">
     <div class="icon">
-      <img id="logoImg" src="https://huggingface.co/datasets/yuval852/CounterFlame1.5/resolve/main/counterflameLogo.png" alt="CounterFlame 1.5 Logo">
+      <img src="https://huggingface.co/datasets/yuval852/CounterFlame1.5/resolve/main/counterflameLogo.png" alt="CounterFlame 1.5 Logo">
     </div>
     <h1>Install CounterFlame 1.5</h1>
     <p class="sub">Tap the button below to start the iOS / iPadOS installation.</p>
     <a class="install" href="itms-services://?action=download-manifest&url=https%3A%2F%2Fyuvalbar300.github.io%2FOTA-GAMES-%2Finstall.plist">Install Now</a>
     <section class="steps">
       <strong>How to install:</strong><br>
-      1. 2. Tap Install Now.<br>
-      2. After you tap "Install Now" and then "Install" exit to  the home screen, the app will begin installing on your device.
+      1. Tap <strong>Install Now</strong>.<br>
+      2. After you tap "Install Now" and then "Install" exit to the home screen, the app will begin installing on your device.
     </section>
-    <p class="note">If the installation does not start, make sure the manifest and app package are accessible and the link is valid.</p>
-  </main>
-
-  <script>
-    const logoImg = document.getElementById("logoImg");
-    logoImg.addEventListener("error", () => {
-      if (!logoImg.dataset.fallback) {
-        logoImg.dataset.fallback = "1";
-        logoImg.src = "./counterflameLogo.png";
-      }
-    });
-  </script>
-</body>
-</html>
+  
