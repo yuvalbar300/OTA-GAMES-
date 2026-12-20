@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101827">
-  <title>OTA Link Builder &amp; Browser — CounterFlame 1.5</title>
+  <title>Install CounterFlame 1.5</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -12,130 +12,61 @@
       padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       color: #f8fafc; background: radial-gradient(circle at top, #243b63, #101827 58%);
     }
-    .wrap {
-      width: min(100%, 760px); display: grid; gap: 20px;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-    }
-    .panel, .card {
-      padding: 28px 24px; border-radius: 24px;
+    .card {
+      width: min(100%, 430px); padding: 34px 26px; text-align: center;
       background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14);
-      box-shadow: 0 20px 60px rgba(0,0,0,.28); backdrop-filter: blur(14px);
+      border-radius: 24px; box-shadow: 0 20px 60px rgba(0,0,0,.28);
+      backdrop-filter: blur(14px);
     }
-    .panel h2 { margin: 0 0 8px; font-size: 20px; }
-    .panel p { margin: 0 0 14px; color: #cbd5e1; font-size: 13.5px; line-height: 1.55; }
-    textarea {
-      width: 100%; min-height: 108px; padding: 12px 14px; border-radius: 14px;
-      border: 1px solid rgba(255,255,255,.16); background: rgba(15,23,42,.72);
-      color: #f8fafc; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12.5px; resize: vertical;
-    }
-    .row { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
-    button, .secondary {
-      border: 0; border-radius: 12px; padding: 12px 16px; font-weight: 700;
-      cursor: pointer; font-size: 14px; text-decoration: none;
-    }
-    .primary { background: linear-gradient(135deg,#3478f6,#6654e8); color: #fff; flex: 1; }
-    .secondary { background: rgba(255,255,255,.12); color: #e2e8f0; }
-    .status { margin-top: 10px; font-size: 12.5px; color: #93c5fd; min-height: 18px; }
-    .card { text-align: center; }
     .icon {
-      width: 82px; height: 82px; margin: 0 auto 20px; overflow: hidden;
+      width: 82px; height: 82px; margin: 0 auto 22px; overflow: hidden;
       border-radius: 22px; box-shadow: 0 10px 28px rgba(79,140,255,.3);
       border: 1px solid rgba(255,255,255,.18);
     }
-    .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    h1 { margin: 0 0 10px; font-size: 26px; }
-    .sub { margin: 0 0 22px; color: #cbd5e1; line-height: 1.6; font-size: 14.5px; }
+    .icon img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+    h1 { margin: 0 0 10px; font-size: 27px; }
+    .sub { margin: 0 0 26px; color: #cbd5e1; line-height: 1.65; font-size: 15px; }
     .install {
-      display: block; width: 100%; padding: 15px 18px; border-radius: 14px;
-      color: #fff; text-decoration: none; font-weight: 700; font-size: 17px;
+      display: block; width: 100%; padding: 16px 20px; border-radius: 14px;
+      color: white; text-decoration: none; font-weight: 700; font-size: 18px;
       background: linear-gradient(135deg,#3478f6,#6654e8);
+      box-shadow: 0 8px 22px rgba(52,120,246,.25);
     }
+    .install:active { transform: scale(.98); }
     .steps {
-      margin-top: 22px; padding: 16px; text-align: left; border-radius: 16px;
-      background: rgba(15,23,42,.55); color: #dbeafe; font-size: 13.5px; line-height: 1.75;
+      margin-top: 26px; padding: 18px; text-align: left; border-radius: 16px;
+      background: rgba(15,23,42,.55); color: #dbeafe; font-size: 14px; line-height: 1.8;
     }
-    .steps strong { color: #fff; }
+    .steps strong { color: white; }
+    .note { margin: 18px 0 0; color: #94a3b8; font-size: 12px; line-height: 1.6; }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <section class="panel">
-      <h2>OTA Link Browser</h2>
-      <p>Paste a Markdown template like <code>[**Download**](&lt;itms-services://...&gt;)</code> or a raw <code>itms-services://</code> URL.</p>
-      <textarea id="inputBox">[**Download**](&lt;itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fyuvalbar300.github.io%2FOTA-GAMES-%2Finstall.plist&gt;)</textarea>
-      <div class="row">
-        <button class="primary" type="button" id="applyBtn">Load Link</button>
-        <button class="secondary" type="button" id="copyRawBtn">Copy URL</button>
-      </div>
-      <div class="status" id="status"></div>
+  <main class="card">
+    <div class="icon">
+      <img id="logoImg" src="https://huggingface.co/datasets/yuval852/CounterFlame1.5/resolve/main/counterflameLogo.png" alt="CounterFlame 1.5 Logo">
+    </div>
+    <h1>Install CounterFlame 1.5</h1>
+    <p class="sub">Tap the button below to start the iOS / iPadOS installation.</p>
+    <a class="install" href="itms-services://?action=download-manifest&url=https%3A%2F%2Fyuvalbar300.github.io%2FOTA-GAMES-%2Finstall.plist">Install Now</a>
+    <section class="steps">
+      <strong>How to install:</strong><br>
+      1. 2. Tap Install Now.<br>
+      2. After you tap "Install Now" and then "Install" exit to  the home screen, the app will begin installing on your device.
     </section>
-
-    <main class="card">
-      <div class="icon">
-        <img id="logoImg" src="https://huggingface.co/datasets/yuval852/CounterFlame1.5/resolve/main/counterflameLogo.png" alt="CounterFlame 1.5 Logo">
-      </div>
-      <h1 id="appTitle">Install CounterFlame 1.5</h1>
-      <p class="sub">Tap the button below to start the iOS / iPadOS installation.</p>
-      <a class="install" id="installBtn" href="itms-services://?action=download-manifest&url=https%3A%2F%2Fyuvalbar300.github.io%2FOTA-GAMES-%2Finstall.plist">Install Now</a>
-      <section class="steps">
-        <strong>How to install:</strong><br>
-        1. 2. Tap Install Now.<br>
-        2. After you tap "Install Now" and then "Install" exit to  the home screen, the app will begin installing on your device.
-      </section>
-    </main>
-  </div>
+    <p class="note">If the installation does not start, make sure the manifest and app package are accessible and the link is valid.</p>
+  </main>
 
   <script>
-    const inputBox = document.getElementById("inputBox");
-    const installBtn = document.getElementById("installBtn");
-    const statusEl = document.getElementById("status");
     const logoImg = document.getElementById("logoImg");
-
-    function extractUrl(text) {
-      const cleaned = text.trim();
-      const angleMatch = cleaned.match(/<\s*(itms-services:\/\/[^\s>]+)\s*>/i);
-      if (angleMatch) return angleMatch[1];
-      const parenMatch = cleaned.match(/\(\s*<?(itms-services:\/\/[^\s)>]+)>?\s*\)/i);
-      if (parenMatch) return parenMatch[1];
-      const directMatch = cleaned.match(/(itms-services:\/\/[^\s]+)/i);
-      return directMatch ? directMatch[1] : "";
-    }
-
-    function applyLink(fromHash = false) {
-      const source = fromHash
-        ? decodeURIComponent(location.hash.replace(/^#ota=/, ""))
-        : inputBox.value;
-      const url = extractUrl(source);
-      if (!url) {
-        statusEl.textContent = "No valid itms-services:// link found.";
-        return;
-      }
-      installBtn.href = url;
-      if (!fromHash) inputBox.value = url;
-      history.replaceState(null, "", "#ota=" + encodeURIComponent(url));
-      statusEl.textContent = "Ready: " + url.slice(0, 56) + (url.length > 56 ? "..." : "");
-    }
-
-    document.getElementById("applyBtn").addEventListener("click", () => applyLink(false));
-    document.getElementById("copyRawBtn").addEventListener("click", async () => {
-      const url = extractUrl(inputBox.value) || installBtn.href;
-      await navigator.clipboard?.writeText(url);
-      statusEl.textContent = "Copied itms-services:// link to clipboard.";
-    });
-
     logoImg.addEventListener("error", () => {
       if (!logoImg.dataset.fallback) {
         logoImg.dataset.fallback = "1";
         logoImg.src = "./counterflameLogo.png";
       }
     });
-
-    if (location.hash.startsWith("#ota=")) {
-      applyLink(true);
-    } else {
-      applyLink(false);
-    }
   </script>
 </body>
 </html>
